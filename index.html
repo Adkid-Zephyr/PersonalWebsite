@@ -228,6 +228,12 @@
         }
         .gateway-card h3 { color: var(--text-primary); }
         .gateway-card span { color: var(--primary-color); font-weight: 600; }
+        .project-link {
+            color: var(--primary-color);
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .project-link:hover { text-decoration: underline; }
         .footer {
             background-color: var(--background-dark);
             padding: 2rem 0;
@@ -307,21 +313,24 @@
                     <div class="project-card">
                         <h5 class="text-primary">Academic Research</h5>
                         <h4>Evolutionary Ensemble Learning for Quant Trading</h4>
-                        <p class="text-secondary">Led a research group on cutting-edge ML, integrated models with evolutionary-ensemble computation, and live-traded the strategy, achieving a Sharpe Ratio of 5.9 and annualized return >235% (with huge luck).</p>
+                        <p class="text-secondary">Led an experimental ML research group and developed an evolutionary-ensemble strategy prototype. Historical internal results are research observations, not independently verified performance claims.</p>
+                        <a class="project-link" href="https://github.com/Adkid-Zephyr/A-live-traded-micro-cap-stock-strategy" target="_blank" rel="noopener">Review the strategy source <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="project-card">
                         <h5 class="text-primary">Internship Project</h5>
                         <h4>High-Performance Monte-Carlo Pricing Engine</h4>
-                        <p class="text-secondary">Leveraging AI tools, developed a pricing engine for equity-linked snowball autocallables, delivering PV and Delta in under 1 second.</p>
+                        <p class="text-secondary">Developed a reproducible Monte Carlo engine for equity-linked snowball autocallables with antithetic paths, pricing uncertainty, Greeks, and fair-coupon estimation.</p>
+                        <a class="project-link" href="https://github.com/Adkid-Zephyr/Monte_Carlo_Princing_Engine" target="_blank" rel="noopener">Review the pricing engine <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6 mb-4">
                     <div class="project-card">
-                        <h5 class="text-primary">Internship Project</h5>
-                        <h4>IPO Prospectus & Due Diligence</h4>
-                        <p class="text-secondary">Assisted in cleaning audited statements for an IPO prospectus and co-authored a due-diligence memo adopted by the VP.</p>
+                        <h5 class="text-primary">Open-source Project</h5>
+                        <h4>Financial Research Agent</h4>
+                        <p class="text-secondary">Built a multi-stage futures research workflow with structured evidence collection, deterministic reporting, review gates, and a web interface.</p>
+                        <a class="project-link" href="https://github.com/Adkid-Zephyr/Financial-research-agent-QBT" target="_blank" rel="noopener">Review the agent source <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
             </div>
@@ -347,7 +356,7 @@
                                 <ul>
                                     <li>Led a reading group on cutting-edge ML, with deep dives into attention mechanisms and the Transformer model.</li>
                                     <li>Employed evolutionary-ensemble computation to integrate models and refined strategies into a deployable system.</li>
-                                    <li>Live-traded a strategy in A-share/ETF markets, achieving a Sharpe of 5.9 and annualized return >235%.</li>
+                                    <li>Evaluated an A-share/ETF strategy in a limited live research setting; the observed results were exploratory and were not independently audited.</li>
                                     <li>Identified cross-market robustness as the next critical challenge, proposing an adaptive validation framework.</li>
                                 </ul>
                             </div>
